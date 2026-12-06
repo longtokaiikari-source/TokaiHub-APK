@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <!-- Terminal frame -->
+    <path android:pathData="M2,4 L22,4 L22,20 L2,20 Z"
+        android:strokeColor="#748FFC" android:strokeWidth="1.8"
+        android:fillColor="#00000000" android:strokeLineJoin="round"/>
+    <!-- Title bar separator -->
+    <path android:pathData="M2,8 L22,8"
+        android:strokeColor="#748FFC" android:strokeWidth="1"/>
+    <!-- Window dots -->
+    <path android:pathData="M5,6 m-1,0 a1,1,0,1,0,2,0 a1,1,0,0,0,-2,0
+                            M8,6 m-1,0 a1,1,0,1,0,2,0 a1,1,0,0,0,-2,0
+                            M11,6 m-1,0 a1,1,0,1,0,2,0 a1,1,0,0,0,-2,0"
+        android:fillColor="#748FFC"/>
+    <!-- Code lines -->
+    <path android:pathData="M4,11.5 L6,11.5 L8,13.5"
+        android:strokeColor="#748FFC" android:strokeWidth="1.5"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000"/>
+    <path android:pathData="M9,13.5 L20,13.5 M4,16.5 L15,16.5"
+        android:strokeColor="#748FFC" android:strokeWidth="1.5"
+        android:strokeLineCap="round"/>
+</vector>

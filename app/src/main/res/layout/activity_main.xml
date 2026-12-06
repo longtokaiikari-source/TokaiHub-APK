@@ -1,0 +1,538 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_main">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="18dp"
+            android:paddingTop="44dp"
+            android:paddingBottom="10dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <View android:layout_width="36dp" android:layout_height="1dp"/>
+
+                <LinearLayout
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="horizontal"
+                    android:gravity="center">
+                    <ImageView android:layout_width="20dp" android:layout_height="20dp"
+                        android:src="@drawable/ic_diamond" android:layout_marginEnd="7dp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="TOKAIHUB" android:textColor="#ECEEFF"
+                        android:textSize="22sp" android:textStyle="bold" android:letterSpacing="0.14"/>
+                </LinearLayout>
+
+                <ImageButton android:id="@+id/btnDiscord"
+                    android:layout_width="34dp" android:layout_height="34dp"
+                    android:src="@drawable/ic_chat"
+                    android:background="@drawable/btn_discord"
+                    android:padding="8dp" android:scaleType="fitCenter"
+                    android:contentDescription="Discord"/>
+            </LinearLayout>
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Roblox Cookie Tool" android:textColor="#121228"
+                android:textSize="10sp" android:fontFamily="sans-serif-light"
+                android:gravity="center" android:layout_marginTop="3dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center"
+                android:layout_marginTop="12dp" android:layout_marginBottom="12dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:background="@drawable/badge_bg"
+                    android:paddingHorizontal="12dp" android:paddingVertical="6dp"
+                    android:layout_marginEnd="8dp">
+                    <ImageView android:id="@+id/rootIcon"
+                        android:layout_width="12dp" android:layout_height="12dp"
+                        android:src="@drawable/ic_root" android:layout_marginEnd="5dp"/>
+                    <TextView android:id="@+id/rootBadge"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Checking…" android:textColor="#252545"
+                        android:textSize="10sp" android:fontFamily="monospace"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:background="@drawable/badge_bg"
+                    android:paddingHorizontal="12dp" android:paddingVertical="6dp">
+                    <View android:id="@+id/accountDot"
+                        android:layout_width="6dp" android:layout_height="6dp"
+                        android:background="@drawable/dot_inactive" android:layout_marginEnd="6dp"/>
+                    <TextView android:id="@+id/accountBadge"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Chưa đăng nhập" android:textColor="#1E1E3A"
+                        android:textSize="10sp" android:fontFamily="monospace"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- 4-Tab bar -->
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="44dp"
+                android:orientation="horizontal"
+                android:background="@drawable/card_dark" android:padding="3dp">
+
+                <Button android:id="@+id/tabCookie"
+                    android:layout_width="0dp" android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:drawableTop="@drawable/ic_key" android:drawablePadding="2dp"
+                    android:text="Cookie" android:textSize="8sp" android:textStyle="bold"
+                    android:gravity="center" android:padding="3dp"
+                    android:background="@drawable/tab_active"
+                    android:stateListAnimator="@null" android:textColor="#6B7EF5"/>
+
+                <Button android:id="@+id/tabGame"
+                    android:layout_width="0dp" android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:drawableTop="@drawable/ic_gamepad" android:drawablePadding="2dp"
+                    android:text="Game" android:textSize="8sp" android:textStyle="bold"
+                    android:gravity="center" android:padding="3dp"
+                    android:background="@null"
+                    android:stateListAnimator="@null" android:textColor="#252545"/>
+
+                <Button android:id="@+id/tabLog"
+                    android:layout_width="0dp" android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:drawableTop="@drawable/ic_log" android:drawablePadding="2dp"
+                    android:text="Log" android:textSize="8sp" android:textStyle="bold"
+                    android:gravity="center" android:padding="3dp"
+                    android:background="@null"
+                    android:stateListAnimator="@null" android:textColor="#252545"/>
+
+                <Button android:id="@+id/tabSettings"
+                    android:layout_width="0dp" android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:drawableTop="@drawable/ic_settings" android:drawablePadding="2dp"
+                    android:text="Cài" android:textSize="8sp" android:textStyle="bold"
+                    android:gravity="center" android:padding="3dp"
+                    android:background="@null"
+                    android:stateListAnimator="@null" android:textColor="#252545"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="@drawable/divider_glow"/>
+
+        <FrameLayout android:layout_width="match_parent"
+            android:layout_height="0dp" android:layout_weight="1">
+
+            <!-- Page: Cookie -->
+            <ScrollView android:id="@+id/pageCookie"
+                android:layout_width="match_parent" android:layout_height="match_parent"
+                android:scrollbars="none" android:fillViewport="true" android:visibility="visible">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="18dp">
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:background="@drawable/card_blue"
+                        android:padding="20dp">
+
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:orientation="horizontal" android:gravity="center_vertical"
+                            android:layout_marginBottom="14dp">
+                            <View android:layout_width="3dp" android:layout_height="14dp"
+                                android:background="@drawable/accent_blue" android:layout_marginEnd="10dp"/>
+                            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                                android:layout_weight="1" android:text="COOKIE"
+                                android:textColor="#6B7EF5" android:textSize="10sp"
+                                android:textStyle="bold" android:letterSpacing="0.25"/>
+                            <ImageView android:layout_width="16dp" android:layout_height="16dp"
+                                android:src="@drawable/ic_key"/>
+                        </LinearLayout>
+
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+                            <EditText android:id="@+id/cookieInput"
+                                android:layout_width="0dp" android:layout_height="90dp"
+                                android:layout_weight="1"
+                                android:hint="Dán .ROBLOSECURITY vào đây…"
+                                android:inputType="textMultiLine|textPassword"
+                                android:textColor="#D8DEFF" android:textColorHint="#1C1C34"
+                                android:textSize="12sp" android:gravity="top"
+                                android:background="@drawable/input_bg" android:padding="12dp"
+                                android:fontFamily="monospace" android:layout_marginEnd="8dp"/>
+                            <LinearLayout android:layout_width="42dp" android:layout_height="90dp"
+                                android:orientation="vertical" android:gravity="center">
+                                <ImageButton android:id="@+id/btnPaste"
+                                    android:layout_width="42dp" android:layout_height="42dp"
+                                    android:src="@drawable/ic_paste"
+                                    android:background="@drawable/btn_icon" android:padding="10dp"
+                                    android:scaleType="fitCenter" android:contentDescription="Paste"/>
+                                <View android:layout_width="match_parent" android:layout_height="6dp"/>
+                                <ImageButton android:id="@+id/btnToggleShow"
+                                    android:layout_width="42dp" android:layout_height="42dp"
+                                    android:src="@drawable/ic_eye"
+                                    android:background="@drawable/btn_icon" android:padding="10dp"
+                                    android:scaleType="fitCenter" android:contentDescription="Show/hide"/>
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <ProgressBar android:id="@+id/progressBar"
+                            android:layout_width="match_parent" android:layout_height="2dp"
+                            android:indeterminate="true"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:indeterminateTint="#5B73F5" android:visibility="gone"
+                            android:layout_marginTop="10dp" android:layout_marginBottom="10dp"/>
+
+                        <Button android:id="@+id/btnInject"
+                            android:layout_width="match_parent" android:layout_height="52dp"
+                            android:text="Xác thực  +  Inject Cookie"
+                            android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold"
+                            android:background="@drawable/btn_blue" android:stateListAnimator="@null"
+                            android:layout_marginTop="4dp"/>
+                    </LinearLayout>
+
+                    <!-- Account card -->
+                    <LinearLayout android:id="@+id/accountCard"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical"
+                        android:background="@drawable/card_dark" android:padding="16dp"
+                        android:layout_marginTop="14dp" android:visibility="gone">
+
+                        <TextView android:id="@+id/avatarText"
+                            android:layout_width="46dp" android:layout_height="46dp"
+                            android:gravity="center" android:text="?"
+                            android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold"
+                            android:background="@drawable/avatar_bg" android:layout_marginEnd="12dp"/>
+
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:orientation="vertical">
+                            <TextView android:id="@+id/tvAccountName"
+                                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="username" android:textColor="#D8DEFF"
+                                android:textSize="13sp" android:textStyle="bold"/>
+                            <TextView android:id="@+id/tvAccountUid"
+                                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="uid: 0" android:textColor="#1E1E3A"
+                                android:textSize="10sp" android:fontFamily="monospace"
+                                android:layout_marginTop="2dp"/>
+                        </LinearLayout>
+
+                        <ImageButton android:id="@+id/btnCopyCookie"
+                            android:layout_width="34dp" android:layout_height="34dp"
+                            android:src="@drawable/ic_copy"
+                            android:background="@drawable/btn_icon" android:padding="8dp"
+                            android:scaleType="fitCenter" android:contentDescription="Copy cookie"
+                            android:layout_marginEnd="6dp"/>
+
+                        <Button android:id="@+id/btnQuickOpen"
+                            android:layout_width="wrap_content" android:layout_height="36dp"
+                            android:drawableStart="@drawable/ic_play" android:drawablePadding="4dp"
+                            android:text="Mở" android:textColor="#40C057"
+                            android:textSize="11sp" android:textStyle="bold"
+                            android:background="@drawable/btn_icon" android:stateListAnimator="@null"
+                            android:paddingHorizontal="10dp"/>
+                    </LinearLayout>
+
+                    <!-- Discord card -->
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical"
+                        android:background="@drawable/card_dark" android:padding="16dp"
+                        android:layout_marginTop="14dp">
+                        <ImageView android:layout_width="16dp" android:layout_height="16dp"
+                            android:src="@drawable/ic_chat" android:layout_marginEnd="10dp"/>
+                        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:text="Cộng đồng TokaiHub"
+                            android:textColor="#252545" android:textSize="12sp"/>
+                        <Button android:id="@+id/btnDiscordCard"
+                            android:layout_width="wrap_content" android:layout_height="34dp"
+                            android:text="Tham gia" android:textColor="#5865F2"
+                            android:textSize="11sp" android:textStyle="bold"
+                            android:background="@drawable/btn_discord" android:stateListAnimator="@null"
+                            android:paddingHorizontal="16dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </ScrollView>
+
+            <!-- Page: Game -->
+            <ScrollView android:id="@+id/pageGame"
+                android:layout_width="match_parent" android:layout_height="match_parent"
+                android:scrollbars="none" android:fillViewport="true" android:visibility="gone">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="18dp">
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:background="@drawable/card_green"
+                        android:padding="20dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:orientation="horizontal" android:gravity="center_vertical"
+                            android:layout_marginBottom="14dp">
+                            <View android:layout_width="3dp" android:layout_height="14dp"
+                                android:background="@drawable/accent_green" android:layout_marginEnd="10dp"/>
+                            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                                android:layout_weight="1" android:text="VÀO GAME"
+                                android:textColor="#44BB77" android:textSize="10sp"
+                                android:textStyle="bold" android:letterSpacing="0.25"/>
+                            <ImageView android:layout_width="16dp" android:layout_height="16dp"
+                                android:src="@drawable/ic_gamepad"/>
+                        </LinearLayout>
+                        <EditText android:id="@+id/placeInput"
+                            android:layout_width="match_parent" android:layout_height="52dp"
+                            android:hint="2753915549  hoặc  roblox.com/games/…"
+                            android:textColor="#D8DEFF" android:textColorHint="#1C1C34"
+                            android:textSize="12sp" android:background="@drawable/input_bg"
+                            android:padding="12dp" android:layout_marginBottom="14dp"
+                            android:singleLine="true" android:imeOptions="actionDone"/>
+                        <Button android:id="@+id/btnOpen"
+                            android:layout_width="match_parent" android:layout_height="52dp"
+                            android:text="Mở Game" android:textColor="#FFFFFF"
+                            android:textSize="13sp" android:textStyle="bold"
+                            android:background="@drawable/btn_green" android:stateListAnimator="@null"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:id="@+id/historyContainer"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:background="@drawable/card_dark"
+                        android:padding="16dp" android:layout_marginTop="14dp" android:visibility="gone">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:orientation="horizontal" android:gravity="center_vertical"
+                            android:layout_marginBottom="10dp">
+                            <ImageView android:layout_width="12dp" android:layout_height="12dp"
+                                android:src="@drawable/ic_clock" android:layout_marginEnd="8dp"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="GẦN ĐÂY" android:textColor="#1E1E3A"
+                                android:textSize="10sp" android:textStyle="bold" android:letterSpacing="0.2"/>
+                        </LinearLayout>
+                        <HorizontalScrollView android:layout_width="match_parent"
+                            android:layout_height="wrap_content" android:scrollbars="none">
+                            <LinearLayout android:id="@+id/historyRow"
+                                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:orientation="horizontal"/>
+                        </HorizontalScrollView>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:background="@drawable/card_dark"
+                        android:padding="16dp" android:layout_marginTop="14dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:orientation="horizontal" android:gravity="center_vertical"
+                            android:layout_marginBottom="8dp">
+                            <ImageView android:layout_width="12dp" android:layout_height="12dp"
+                                android:src="@drawable/ic_info" android:layout_marginEnd="8dp"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="HƯỚNG DẪN" android:textColor="#1A1A38"
+                                android:textSize="10sp" android:textStyle="bold" android:letterSpacing="0.2"/>
+                        </LinearLayout>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:text="· PlaceID thuần (vd: 2753915549)\n· Link roblox.com/games/ID\n· Link VIP: URL kèm privateServerLinkCode"
+                            android:textColor="#141430" android:textSize="11sp" android:lineSpacingExtra="4dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </ScrollView>
+
+            <!-- Page: Log -->
+            <LinearLayout android:id="@+id/pageLog"
+                android:layout_width="match_parent" android:layout_height="match_parent"
+                android:orientation="vertical" android:padding="18dp" android:visibility="gone">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:layout_marginBottom="10dp">
+                    <ImageView android:layout_width="12dp" android:layout_height="12dp"
+                        android:src="@drawable/ic_log" android:layout_marginEnd="8dp"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="LOG"
+                        android:textColor="#141432" android:textSize="10sp"
+                        android:textStyle="bold" android:letterSpacing="0.3"/>
+                    <ImageButton android:id="@+id/btnClearLog"
+                        android:layout_width="32dp" android:layout_height="32dp"
+                        android:src="@drawable/ic_trash"
+                        android:background="@drawable/badge_bg" android:padding="8dp"
+                        android:scaleType="fitCenter" android:contentDescription="Clear log"/>
+                </LinearLayout>
+
+                <ScrollView android:id="@+id/logScroll"
+                    android:layout_width="match_parent" android:layout_height="0dp"
+                    android:layout_weight="1" android:background="@drawable/card_dark"
+                    android:padding="14dp" android:scrollbars="none">
+                    <TextView android:id="@+id/logText"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:textSize="11sp" android:fontFamily="monospace"
+                        android:lineSpacingExtra="3dp"/>
+                </ScrollView>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:layout_marginTop="12dp">
+                    <ImageView android:layout_width="18dp" android:layout_height="18dp"
+                        android:src="@drawable/ic_diamond" android:layout_marginEnd="10dp"/>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:orientation="vertical">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="v2.5.0  ·  TokaiHub" android:textColor="#161636"
+                            android:textSize="10sp" android:textStyle="bold"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="longtokaiikari-source" android:textColor="#0E0E28"
+                            android:textSize="10sp" android:fontFamily="monospace" android:layout_marginTop="2dp"/>
+                    </LinearLayout>
+                    <Button android:id="@+id/btnDiscordLog"
+                        android:layout_width="wrap_content" android:layout_height="30dp"
+                        android:drawableStart="@drawable/ic_chat" android:drawablePadding="5dp"
+                        android:text="Discord" android:textColor="#5865F2"
+                        android:textSize="10sp" android:textStyle="bold"
+                        android:background="@drawable/btn_discord" android:stateListAnimator="@null"
+                        android:paddingHorizontal="12dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Page: Settings -->
+            <ScrollView android:id="@+id/pageSettings"
+                android:layout_width="match_parent" android:layout_height="match_parent"
+                android:scrollbars="none" android:fillViewport="true" android:visibility="gone">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="18dp">
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:background="@drawable/card_dark"
+                        android:padding="16dp" android:layout_marginBottom="14dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:orientation="horizontal" android:gravity="center_vertical"
+                            android:layout_marginBottom="12dp">
+                            <ImageView android:layout_width="12dp" android:layout_height="12dp"
+                                android:src="@drawable/ic_settings" android:layout_marginEnd="8dp"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="ROBLOX PACKAGE" android:textColor="#1E1E3A"
+                                android:textSize="10sp" android:textStyle="bold" android:letterSpacing="0.2"/>
+                        </LinearLayout>
+                        <EditText android:id="@+id/packageInput"
+                            android:layout_width="match_parent" android:layout_height="48dp"
+                            android:hint="com.roblox.client"
+                            android:textColor="#D8DEFF" android:textColorHint="#1C1C34"
+                            android:textSize="12sp" android:background="@drawable/input_bg"
+                            android:padding="12dp" android:layout_marginBottom="12dp"
+                            android:singleLine="true" android:fontFamily="monospace"/>
+                        <Button android:id="@+id/btnSavePackage"
+                            android:layout_width="match_parent" android:layout_height="44dp"
+                            android:text="Lưu Package" android:textColor="#FFFFFF"
+                            android:textSize="12sp" android:textStyle="bold"
+                            android:background="@drawable/btn_blue" android:stateListAnimator="@null"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:background="@drawable/card_dark"
+                        android:padding="16dp" android:layout_marginBottom="14dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:orientation="horizontal" android:gravity="center_vertical"
+                            android:layout_marginBottom="12dp">
+                            <ImageView android:layout_width="12dp" android:layout_height="12dp"
+                                android:src="@drawable/ic_root" android:layout_marginEnd="8dp"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="TÀI KHOẢN" android:textColor="#1E1E3A"
+                                android:textSize="10sp" android:textStyle="bold" android:letterSpacing="0.2"/>
+                        </LinearLayout>
+                        <TextView android:id="@+id/tvSavedAccount"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:text="(chưa đăng nhập)" android:textColor="#252545"
+                            android:textSize="12sp" android:fontFamily="monospace"
+                            android:layout_marginBottom="6dp"/>
+                        <Button android:id="@+id/btnVerifyCookie"
+                            android:layout_width="match_parent" android:layout_height="44dp"
+                            android:text="Kiểm tra Cookie" android:textColor="#FFFFFF"
+                            android:textSize="12sp" android:textStyle="bold"
+                            android:background="@drawable/btn_blue" android:stateListAnimator="@null"
+                            android:layout_marginBottom="8dp"/>
+                        <Button android:id="@+id/btnClearData"
+                            android:layout_width="match_parent" android:layout_height="44dp"
+                            android:text="Xóa toàn bộ dữ liệu" android:textColor="#FFFFFF"
+                            android:textSize="12sp" android:textStyle="bold"
+                            android:background="@drawable/btn_danger" android:stateListAnimator="@null"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:background="@drawable/card_dark"
+                        android:padding="16dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:orientation="horizontal" android:gravity="center_vertical"
+                            android:layout_marginBottom="10dp">
+                            <ImageView android:layout_width="12dp" android:layout_height="12dp"
+                                android:src="@drawable/ic_info" android:layout_marginEnd="8dp"/>
+                            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:text="THÔNG TIN" android:textColor="#1E1E3A"
+                                android:textSize="10sp" android:textStyle="bold" android:letterSpacing="0.2"/>
+                        </LinearLayout>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:text="v2.5.0\nTokaiHub — Roblox Cookie Tool\nlongtokaiikari-source"
+                            android:textColor="#1A1A38" android:textSize="11sp"
+                            android:fontFamily="monospace" android:lineSpacingExtra="4dp"
+                            android:layout_marginBottom="12dp"/>
+                        <Button android:id="@+id/btnDiscordSettings"
+                            android:layout_width="match_parent" android:layout_height="44dp"
+                            android:drawableStart="@drawable/ic_chat" android:drawablePadding="8dp"
+                            android:text="Tham gia Discord" android:textColor="#5865F2"
+                            android:textSize="12sp" android:textStyle="bold"
+                            android:background="@drawable/btn_discord" android:stateListAnimator="@null"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </ScrollView>
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- Root overlay -->
+    <LinearLayout android:id="@+id/rootOverlay"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:gravity="center"
+        android:background="#EE060610" android:padding="44dp" android:visibility="gone">
+        <ImageView android:layout_width="56dp" android:layout_height="56dp"
+            android:src="@drawable/ic_diamond" android:layout_marginBottom="20dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="TOKAIHUB" android:textColor="#ECEEFF"
+            android:textSize="22sp" android:textStyle="bold" android:gravity="center"
+            android:letterSpacing="0.18" android:layout_marginBottom="8dp"/>
+        <View android:layout_width="36dp" android:layout_height="2dp"
+            android:background="#FA5252" android:layout_gravity="center"
+            android:layout_marginBottom="20dp"/>
+        <TextView android:id="@+id/overlayMsg"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="" android:textColor="#34344A" android:textSize="13sp"
+            android:gravity="center" android:lineSpacingExtra="8dp"
+            android:layout_marginBottom="28dp"/>
+        <Button android:id="@+id/btnRetry"
+            android:layout_width="wrap_content" android:layout_height="44dp"
+            android:text="Thử lại" android:textColor="#FFFFFF" android:textSize="13sp"
+            android:background="@drawable/btn_blue" android:stateListAnimator="@null"
+            android:paddingHorizontal="32dp"/>
+    </LinearLayout>
+
+    <!-- Splash overlay -->
+    <FrameLayout android:id="@+id/splashOverlay"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="#07070F">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+            android:orientation="vertical" android:gravity="center">
+            <ImageView android:id="@+id/splashLogo"
+                android:layout_width="72dp" android:layout_height="72dp"
+                android:src="@drawable/ic_diamond" android:alpha="0"
+                android:layout_marginBottom="22dp"/>
+            <TextView android:id="@+id/splashTitle"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="TOKAIHUB" android:textColor="#ECEEFF"
+                android:textSize="30sp" android:textStyle="bold"
+                android:letterSpacing="0.18" android:alpha="0"/>
+            <TextView android:id="@+id/splashSub"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Roblox Cookie Tool" android:textColor="#1E1E45"
+                android:textSize="12sp" android:fontFamily="sans-serif-light"
+                android:alpha="0" android:layout_marginTop="6dp"/>
+        </LinearLayout>
+    </FrameLayout>
+
+</FrameLayout>

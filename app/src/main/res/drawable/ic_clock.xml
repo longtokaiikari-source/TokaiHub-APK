@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <!-- Face -->
+    <path android:pathData="M12,2 A10,10,0,1,0,12,22 A10,10,0,0,0,12,2Z"
+        android:strokeColor="#444466" android:strokeWidth="1.8"
+        android:fillColor="#00000000"/>
+    <!-- Tick marks 12/3/6/9 -->
+    <path android:pathData="M12,4 L12,6.5 M19.5,12 L17,12 M12,19.5 L12,17 M4.5,12 L7,12"
+        android:strokeColor="#444466" android:strokeWidth="1.5"
+        android:strokeLineCap="round"/>
+    <!-- Hour hand -->
+    <path android:pathData="M12,12 L9,8"
+        android:strokeColor="#444466" android:strokeWidth="2.2"
+        android:strokeLineCap="round"/>
+    <!-- Minute hand -->
+    <path android:pathData="M12,12 L12,6"
+        android:strokeColor="#444466" android:strokeWidth="2"
+        android:strokeLineCap="round"/>
+    <!-- Center dot -->
+    <path android:pathData="M12,10.5 A1.5,1.5,0,1,0,12,13.5 A1.5,1.5,0,0,0,12,10.5Z"
+        android:fillColor="#444466"/>
+</vector>

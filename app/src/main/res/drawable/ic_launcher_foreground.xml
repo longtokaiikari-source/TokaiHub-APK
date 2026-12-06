@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer glow ring -->
+    <path
+        android:pathData="M54,54m-38,0a38,38 0 1,0 76,0a38,38 0 1,0 -76,0"
+        android:fillAlpha="0.08"
+        android:fillColor="#5B73F5"/>
+
+    <!-- Diamond ring ◈ (evenOdd = ring shape) -->
+    <path
+        android:pathData="M54,16 L92,54 L54,92 L16,54 Z M54,34 L74,54 L54,74 L34,54 Z"
+        android:fillType="evenOdd">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="16" android:startY="16"
+                android:endX="92" android:endY="92"
+                android:startColor="#5B73F5"
+                android:endColor="#9B59B6"/>
+        </aapt:attr>
+    </path>
+
+    <!-- Center diamond dot -->
+    <path
+        android:pathData="M54,49 L59,54 L54,59 L49,54 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="49" android:startY="49"
+                android:endX="59" android:endY="59"
+                android:startColor="#FFFFFF"
+                android:endColor="#B0BFFF"/>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle horizontal shine line -->
+    <path
+        android:pathData="M32,54 L76,54"
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.06"
+        android:strokeWidth="1"
+        android:fillColor="#00000000"/>
+</vector>
