@@ -1,0 +1,7 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <!-- Rounded play triangle -->
+    <path android:pathData="M7,4.5 C5.8,4.5 5,5.5 5,6.8 L5,17.2 C5,18.5 5.8,19.5 7,19.5 C7.6,19.5 8.2,19.2 8.7,18.8 L18.5,13 C19.5,12.4 19.5,11.6 18.5,11 L8.7,5.2 C8.2,4.8 7.6,4.5 7,4.5Z"
+        android:fillColor="#40C057"/>
+</vector>
