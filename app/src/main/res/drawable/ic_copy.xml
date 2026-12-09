@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <!-- Back document -->
+    <path android:pathData="M5,3 L15,3 L15,15 L5,15 Z"
+        android:strokeColor="#8899CC" android:strokeWidth="1.6"
+        android:fillColor="#00000000" android:strokeLineJoin="round"/>
+    <!-- Front document (covers bottom-right) -->
+    <path android:pathData="M9,7 L19,7 L19,19 L9,19 Z"
+        android:strokeColor="#8899CC" android:strokeWidth="1.6"
+        android:fillColor="#0D0D1A" android:strokeLineJoin="round"/>
+    <!-- Lines on front doc -->
+    <path android:pathData="M11,11 L17,11 M11,14 L17,14 M11,17 L14,17"
+        android:strokeColor="#8899CC" android:strokeWidth="1.3"
+        android:strokeLineCap="round"/>
+</vector>

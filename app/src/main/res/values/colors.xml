@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="c_bg">#05060D</color>
+    <color name="c_blue">#6E7FF7</color>
+    <color name="c_violet">#9B6CFF</color>
+    <color name="c_green">#3DDC97</color>
+    <color name="c_red">#FF6B6B</color>
+    <color name="c_idle">#4B5378</color>
+    <color name="c_text">#F1F3FF</color>
+    <color name="c_text2">#A6AFD3</color>
+    <color name="c_text3">#6B7399</color>
+</resources>
